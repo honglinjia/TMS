@@ -6,7 +6,7 @@ using Volo.Abp;
 var builder = WebApplication.CreateBuilder(args);
 
 // 本地覆盖优先：appsettings.local.json（不入库） > 环境变量 > appsettings.json
-builder.Configuration.AddJsonFile("appsettings.local.json", optional: true, reloadOnChange: true);
+builder.Configuration.AddJsonFile(Path.Combine(builder.Environment.ContentRootPath, "appsettings.local.json"), optional: true, reloadOnChange: true);
 builder.Configuration.AddEnvironmentVariables();
 builder.Configuration.AddCommandLine(args);
 
