@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+<ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Volo.Abp.Core" Version="11.0.1" />
+    <ProjectReference Include="../TMS.Domain/TMS.Domain.csproj" />
+    <ProjectReference Include="../TMS.Domain.Shared/TMS.Domain.Shared.csproj" />
+    <ProjectReference Include="../TMS.Application.Contracts/TMS.Application.Contracts.csproj" />
+    <ProjectReference Include="../TMS.EntityFrameworkCore/TMS.EntityFrameworkCore.csproj" />
+</ItemGroup>
+</Project>

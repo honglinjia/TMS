@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+<ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="../TMS.Application/TMS.Application.csproj" />
+    <ProjectReference Include="../TMS.Application.Contracts/TMS.Application.Contracts.csproj" />
+    <ProjectReference Include="../TMS.Domain/TMS.Domain.csproj" />
+</ItemGroup>
+</Project>

@@ -1,0 +1,43 @@
+# ===== 本地敏感配置（天地图 Key 等，绝不入库） =====
+**/appsettings.local.json
+**/appsettings.*.local.json
+.env
+.env.*
+!.env.example
+
+# ===== .NET 构建产物 =====
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# ===== 前端依赖与产物 =====
+**/node_modules/
+**/dist/
+**/.vite/
+**/.uni_modules/
+**/unpackage/
+
+# ===== 本地数据与运行产物 =====
+*.db
+*.db-shm
+*.db-wal
+*.db.bak.*
+**/mailout/
+**/logs/
+*.log
+
+# ===== 编辑器与系统文件 =====
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ===== 临时文件 =====
+*.tmp
+*.bak
+_*args.json
+_tableinfo.json
+_verify_online.json
+appendix_c_args.json

@@ -1,0 +1,16 @@
+{
+  "name": "TMS司机端",
+  "appid": "",
+  "description": "TMS 运输管理系统司机端 / 轻量访问端（uni-app H5）",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "h5": {
+    "devServer": {
+      "port": 8080
+    },
+    "router": {
+      "mode": "hash"
+    },
+    "title": "TMS 司机端"
+  }
+}

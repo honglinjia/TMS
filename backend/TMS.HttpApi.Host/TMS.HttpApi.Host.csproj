@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>TMS.HttpApi.Host</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="11.0.1" />
+    <PackageReference Include="Volo.Abp.AspNetCore.Mvc" Version="11.0.1" />
+    <PackageReference Include="Volo.Abp.Auditing" Version="11.0.1" />
+    <PackageReference Include="Volo.Abp.EntityFrameworkCore.Sqlite" Version="11.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../TMS.HttpApi/TMS.HttpApi.csproj" />
+    <ProjectReference Include="../TMS.Application/TMS.Application.csproj" />
+    <ProjectReference Include="../TMS.EntityFrameworkCore/TMS.EntityFrameworkCore.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,20 @@
+{
+  "pages": [
+    { "path": "pages/login", "style": { "navigationBarTitleText": "TMS 司机端", "navigationStyle": "custom" } },
+    { "path": "pages/tasks", "style": { "navigationBarTitleText": "我的任务", "enablePullDownRefresh": true } },
+    { "path": "pages/pickup", "style": { "navigationBarTitleText": "提货签到" } },
+    { "path": "pages/node", "style": { "navigationBarTitleText": "节点上报" } },
+    { "path": "pages/exception", "style": { "navigationBarTitleText": "异常上报" } },
+    { "path": "pages/sign", "style": { "navigationBarTitleText": "签收与回单" } },
+    { "path": "pages/mine", "style": { "navigationBarTitleText": "我的" } },
+    { "path": "pages/portal", "style": { "navigationBarTitleText": "客户门户" } }
+  ],
+  "globalStyle": {
+    "navigationBarBackgroundColor": "#0B241A",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "TMS",
+    "backgroundColor": "#06110D",
+    "backgroundTextStyle": "light",
+    "enablePullDownRefresh": false
+  }
+}

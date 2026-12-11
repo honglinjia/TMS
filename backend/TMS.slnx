@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="TMS.Application.Contracts/TMS.Application.Contracts.csproj" />
+  <Project Path="TMS.Application/TMS.Application.csproj" />
+  <Project Path="TMS.Domain.Shared/TMS.Domain.Shared.csproj" />
+  <Project Path="TMS.Domain/TMS.Domain.csproj" />
+  <Project Path="TMS.EntityFrameworkCore/TMS.EntityFrameworkCore.csproj" />
+  <Project Path="TMS.HttpApi.Host/TMS.HttpApi.Host.csproj" />
+  <Project Path="TMS.HttpApi/TMS.HttpApi.csproj" />
+</Solution>
